@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": 1,
+    "category": "Delivery",
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery takes 3 to 5 business days. Express delivery takes 1 to 2 business days."
+  },
+  {
+    "id": 2,
+    "category": "Delivery",
+    "question": "Do you offer free delivery?",
+    "answer": "Yes, free standard delivery is available for orders above Rs. 999. Orders below Rs. 999 have a delivery charge of Rs. 50."
+  },
+  {
+    "id": 3,
+    "category": "Delivery",
+    "question": "Can I track my order?",
+    "answer": "Yes, customers can track their orders using the tracking link sent to their registered email address after shipment."
+  },
+  {
+    "id": 4,
+    "category": "Returns",
+    "question": "What is your return policy?",
+    "answer": "Products can be returned within 7 days of delivery, provided they are unused and in their original packaging."
+  },
+  {
+    "id": 5,
+    "category": "Returns",
+    "question": "Can I return a damaged product?",
+    "answer": "Yes, damaged products can be returned within 7 days of delivery. Customers must provide photographs of the damaged product."
+  },
+  {
+    "id": 6,
+    "category": "Returns",
+    "question": "Are all products eligible for returns?",
+    "answer": "No, certain products such as personal care items, perishable goods, and customized products are not eligible for returns."
+  },
+  {
+    "id": 7,
+    "category": "Refunds",
+    "question": "How long does a refund take?",
+    "answer": "Refunds are processed within 5 to 7 business days after the returned product passes quality inspection."
+  },
+  {
+    "id": 8,
+    "category": "Refunds",
+    "question": "Where will I receive my refund?",
+    "answer": "Refunds are credited to the original payment method used during the purchase."
+  },
+  {
+    "id": 9,
+    "category": "Payments",
+    "question": "What payment methods are accepted?",
+    "answer": "ShopEase accepts UPI, debit cards, credit cards, net banking, and cash on delivery."
+  },
+  {
+    "id": 10,
+    "category": "Payments",
+    "question": "Is cash on delivery available?",
+    "answer": "Yes, cash on delivery is available for eligible delivery locations and orders up to Rs. 10,000."
+  },
+  {
+    "id": 11,
+    "category": "Cancellation",
+    "question": "Can I cancel my order?",
+    "answer": "Yes, customers can cancel their orders before the order is shipped. Orders cannot be cancelled after shipment."
+  },
+  {
+    "id": 12,
+    "category": "Cancellation",
+    "question": "Will I receive a refund if I cancel my order?",
+    "answer": "For prepaid orders cancelled before shipment, the full amount is refunded to the original payment method within 5 to 7 business days."
+  }
+]
